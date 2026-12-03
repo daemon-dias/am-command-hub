@@ -52,12 +52,12 @@
   },
   "last_summary": {
     "goal": 1100240,
-    "rev": 1115121,
-    "p2g": 757427,
-    "rev_pct": 101.4,
-    "p2g_pct": 68.8,
-    "updated": "2026-12-02",
-    "note": "Q4 Day 63. 260 unique PRO_LEVEL rows via Sheets get_values. Gap +357,693. 59 upside accounts. Gmail connector INVALIDATED - no Gmail lead scan; Slack + Calendar scanned (Granola tools failed to load); 0 new leads."
+    "rev": 1137760,
+    "p2g": 769249,
+    "rev_pct": 103.4,
+    "p2g_pct": 69.9,
+    "updated": "2026-12-03",
+    "note": "Q4 Day 64. 260 unique PRO_LEVEL rows via Sheets get_values. Gap +368,511. 59 upside accounts. Gmail + Granola + Slack scanned; 0 new leads."
   },
   "hub_wins": [],
   "hub_feedback": [],
