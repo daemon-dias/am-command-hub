@@ -54,12 +54,12 @@
   },
   "last_summary": {
     "goal": 1100240,
-    "rev": 1151811,
-    "p2g": 781070,
-    "rev_pct": 104.7,
-    "p2g_pct": 71.0,
-    "updated": "2026-12-04",
-    "note": "Q4 Day 65. 260 unique PRO_LEVEL rows via Sheets get_values. Gap +370,741. 59 upside accounts. Gmail + Granola + Slack scanned; 2 new leads (Marco Carcamo, Todd Sensenbach)."
+    "rev": 1165945,
+    "p2g": 816533,
+    "rev_pct": 106.0,
+    "p2g_pct": 74.2,
+    "updated": "2026-12-07",
+    "note": "Q4 Day 68. 260 unique PRO_LEVEL rows via Sheets get_values. Gap +349,412. 61 upside accounts. Gmail + Granola + Slack scanned; 2 new leads (Anthony Richards, Joshua Carter)."
   },
   "hub_wins": [],
   "hub_feedback": [],
@@ -115,6 +115,8 @@
     "card-kyle-sullivan": "2026-11-10",
     "card-josh-kennon": "2026-11-24",
     "card-marco-carcamo": "2026-12-04",
-    "card-todd-sensenbach": "2026-12-04"
+    "card-todd-sensenbach": "2026-12-04",
+    "card-anthony-richards": "2026-12-07",
+    "card-joshua-carter": "2026-12-07"
   }
 }
