@@ -25,7 +25,9 @@
     "custom-1777405332834": "Closed Won",
     "card-lenny-hughes": "Introduction",
     "card-marco-carcamo": "Introduction",
-    "card-todd-sensenbach": "Introduction"
+    "card-todd-sensenbach": "Introduction",
+    "card-michael-kimball": "Introduction",
+    "card-jay-green": "Introduction"
   },
   "onboarding_notes": {
     "card-john-harrison": "Waiting for hatch integration",
@@ -53,13 +55,13 @@
     "nolan-jacobs-iyc": "Solved, Nivah's account"
   },
   "last_summary": {
-    "goal": 1100240,
-    "rev": 1165945,
-    "p2g": 816533,
-    "rev_pct": 106.0,
-    "p2g_pct": 74.2,
-    "updated": "2026-12-07",
-    "note": "Q4 Day 68. 260 unique PRO_LEVEL rows via Sheets get_values. Gap +349,412. 61 upside accounts. Gmail + Granola + Slack scanned; 2 new leads (Anthony Richards, Joshua Carter)."
+    "goal": 1097085,
+    "rev": 1310720,
+    "p2g": 898458,
+    "rev_pct": 119.5,
+    "p2g_pct": 81.9,
+    "updated": "2026-12-14",
+    "note": "Q4 Day 75. 260 unique PRO_LEVEL rows via Sheets get_values. Gap +412,262. 60 upside accounts. Gmail + Slack scanned (Granola tools failed to load); 2 new leads (Michael Kimball, Jay Green)."
   },
   "hub_wins": [],
   "hub_feedback": [],
@@ -117,6 +119,8 @@
     "card-marco-carcamo": "2026-12-04",
     "card-todd-sensenbach": "2026-12-04",
     "card-anthony-richards": "2026-12-07",
-    "card-joshua-carter": "2026-12-07"
+    "card-joshua-carter": "2026-12-07",
+    "card-michael-kimball": "2026-12-14",
+    "card-jay-green": "2026-12-14"
   }
 }
