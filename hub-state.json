@@ -56,12 +56,12 @@
   },
   "last_summary": {
     "goal": 1097085,
-    "rev": 1310720,
-    "p2g": 898458,
-    "rev_pct": 119.5,
-    "p2g_pct": 81.9,
-    "updated": "2026-12-14",
-    "note": "Q4 Day 75. 260 unique PRO_LEVEL rows via Sheets get_values. Gap +412,262. 60 upside accounts. Gmail + Slack scanned (Granola tools failed to load); 2 new leads (Michael Kimball, Jay Green)."
+    "rev": 1310465,
+    "p2g": 910142,
+    "rev_pct": 119.4,
+    "p2g_pct": 83.0,
+    "updated": "2026-12-15",
+    "note": "Q4 Day 76. 261 unique PRO_LEVEL rows via Sheets get_values. Gap +400,323. 62 upside accounts. Gmail + Slack scanned (Granola tools failed to load); 1 new lead (JP Preston)."
   },
   "hub_wins": [],
   "hub_feedback": [],
@@ -121,6 +121,7 @@
     "card-anthony-richards": "2026-12-07",
     "card-joshua-carter": "2026-12-07",
     "card-michael-kimball": "2026-12-14",
-    "card-jay-green": "2026-12-14"
+    "card-jay-green": "2026-12-14",
+    "card-jp-preston": "2026-12-15"
   }
 }
