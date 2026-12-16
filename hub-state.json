@@ -56,12 +56,12 @@
   },
   "last_summary": {
     "goal": 1097085,
-    "rev": 1310465,
-    "p2g": 910142,
-    "rev_pct": 119.4,
-    "p2g_pct": 83.0,
-    "updated": "2026-12-15",
-    "note": "Q4 Day 76. 261 unique PRO_LEVEL rows via Sheets get_values. Gap +400,323. 62 upside accounts. Gmail + Slack scanned (Granola tools failed to load); 1 new lead (JP Preston)."
+    "rev": 1352000,
+    "p2g": 921826,
+    "rev_pct": 123.2,
+    "p2g_pct": 84.0,
+    "updated": "2026-12-16",
+    "note": "Q4 Day 77. 261 unique PRO_LEVEL rows via Drive CSV export. Gap +430,174. 57 upside accounts. Gmail + Slack scanned (Granola tools failed to load); 0 new leads."
   },
   "hub_wins": [],
   "hub_feedback": [],
