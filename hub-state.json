@@ -56,12 +56,12 @@
   },
   "last_summary": {
     "goal": 1097085,
-    "rev": 1352000,
-    "p2g": 921826,
-    "rev_pct": 123.2,
-    "p2g_pct": 84.0,
-    "updated": "2026-12-17",
-    "note": "Q4 Day 78. 261 unique PRO_LEVEL rows via Sheets get_values. Gap +430,175. 57 upside accounts. Totals identical to Dec 16 (sheet may not have refreshed). Gmail + Slack + Granola scanned; 1 new lead (Chris Barrett)."
+    "rev": 1379619,
+    "p2g": 945194,
+    "rev_pct": 125.8,
+    "p2g_pct": 86.2,
+    "updated": "2026-12-18",
+    "note": "Q4 Day 79. 262 PRO_LEVEL rows via Drive CSV export (parsed by header). Goal matches prior ($1,097,085). Gap +434,425. 52 upside accounts. 2 new leads (Ian Wolf, Todd Snyder). Granola SSO expired — not scanned."
   },
   "hub_wins": [],
   "hub_feedback": [],
@@ -123,6 +123,8 @@
     "card-michael-kimball": "2026-12-14",
     "card-jay-green": "2026-12-14",
     "card-jp-preston": "2026-12-15",
-    "card-chris-barrett": "2026-12-17"
+    "card-chris-barrett": "2026-12-17",
+    "card-ian-wolf": "2026-12-18",
+    "card-todd-snyder": "2026-12-18"
   }
 }
